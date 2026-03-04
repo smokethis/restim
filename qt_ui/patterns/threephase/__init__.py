@@ -19,11 +19,12 @@ from .vertical_oscillation import VerticalOscillationPattern
 from .w_shape import WShapePattern
 from .panning1 import PanningPattern1
 from .panning2 import PanningPattern2
+from .beat_frequency import BeatFrequencyPattern
 
 # Make patterns available at package level
 __all__ = [
     'MousePattern', 'CirclePattern',  # Priority patterns first
-    'ButterflyPattern', 'DeepThrobPattern', 'FigureEightPattern',
+    'ButterflyPattern', 'BeatFrequencyPattern', 'DeepThrobPattern', 'FigureEightPattern',
     'JerkyStrokePattern', 'LightningStrikePattern', 'MicroCirclesPattern',
     'OrbitingCirclesPattern', 'RandomWalkPattern', 'RoseCurvePattern',
     'SpirographPattern', 'TremorCirclePattern', 'VerticalOscillationPattern',
